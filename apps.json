@@ -89,7 +89,54 @@
       "size": 4998719,
       "sha256": "6fe305de6a202d39ae0782af810915183a309b9a495726f52ce91a0d62558bf2",
       "run": "XQ55 ADB Manager.bat",
-      "page": "https://xq55.com/xq55-adb-manager/"
+      "page": "https://xq55.com/xq55-adb-manager/",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/icon.png",
+        "size": 6727,
+        "sha256": "14b9a1e2ee14b896b771493eb972ed1b4466b73379afc18df62a969be231ee71"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
+          "size": 250164,
+          "sha256": "aabd6df5ec3315343a616f935c7a501524d31a4168620b96ac4e34ca6d74636d"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
+          "size": 265592,
+          "sha256": "fcff66aea81ac71fcedb3b4353e29a4e436cbeded5f19493d16d7b48c44f272d"
+        }
+      ],
+      "desc": {
+        "ar": "برنامج لإدارة تطبيقات هاتف أندرويد من الكمبيوتر عبر ADB، دون روت. يعرض تطبيقات جهازك بأسمائها وأيقوناتها، ويعطل الزائد منها أو يحذفه، مع زر للتراجع عن آخر عملية. لكل تطبيق معروف تصنيف أمان: معتمد XQ55 أو بحذر أو خطر. وفيه تثبيت ملفات APK واستخراجها، وإدارة صلاحيات التطبيقات، ونقل الملفات بين الهاتف والكمبيوتر، وفحص التطبيقات المشبوهة، والاتصال عبر USB أو Wi-Fi.",
+        "en": "Manage the apps of an Android phone from your computer through ADB, without root. It shows the apps on your device with their names and icons, and disables or deletes the ones you do not need, with a button to undo the last operation. Known apps have a safety rating: XQ55 approved, Caution or Danger. It also installs and extracts APK files, manages app permissions, moves files between phone and computer, checks for suspicious apps, and connects over USB or Wi-Fi."
+      },
+      "privacy": {
+        "ar": "لا يجمع البرنامج بياناتك ولا يرسلها إلى أحد، ولا إعلانات فيه ولا حساب.\n\nما يحفظه في الكمبيوتر فقط: إعداداتك، وسجل الحذف والتعطيل اللازم للتراجع، والنسخ الاحتياطية للتطبيقات في مجلد المستندات، والملفات التي تختار سحبها أو استخراجها. وتبقى أيقونات التطبيقات في مجلد الملفات المؤقتة. وقد يظهر الرقم التسلسلي لجهازك في أسماء هذه الملفات والمجلدات. حذف البرنامج لا يحذف هذه الملفات، ويمكنك حذفها بنفسك.\n\nما يضعه في الهاتف: أداة مساعدة صغيرة وأيقونات مؤقتة في المجلد data/local/tmp، لقراءة أسماء التطبيقات وأيقوناتها. لا تتصل الأداة بالإنترنت.\n\nمتى يتصل بالإنترنت:\nأولا: عند التشغيل يفتح صفحة البرنامج في XQ55.com ليعرف رقم آخر إصدار. لا يرسل معها بيانات عنك أو عن جهازك، ويصل إلى الموقع عنوان IP كأي زيارة. يمكنك إيقاف ذلك من زر الخيارات.\nثانيا: إن لم يجد أداة ADB يسألك قبل تنزيلها من Google.\nثالثا: روابط الموقع تفتح في متصفحك حين تضغطها.\n\nالاتصال بالهاتف عبر USB أو Wi-Fi يتم مباشرة بين الكمبيوتر والهاتف.",
+        "en": "The program does not collect your data or send it to anyone. It has no ads and no account.\n\nWhat it keeps, on your computer only: your settings, the record of deleted and disabled apps that undo needs, app backups in the Documents folder, and the files you choose to pull or extract. App icons stay in the temporary files folder. The serial number of your device may appear in the names of these files and folders. Removing the program does not remove these files. You can delete them yourself.\n\nWhat it puts on the phone: a small helper and temporary icons in the folder data/local/tmp, to read app names and icons. The helper does not use the internet.\n\nWhen it uses the internet:\nFirst: at start it opens the program page on XQ55.com to learn the latest version number. It sends no data about you or your device, and the site receives an IP address as with any visit. You can turn this off from the Options button.\nSecond: if it does not find the ADB tool, it asks you before downloading it from Google.\nThird: links to the site open in your browser when you press them.\n\nThe connection to the phone over USB or Wi-Fi is direct between the computer and the phone."
+      },
+      "permissions": {
+        "ar": [
+          "تصحيح أخطاء USB في الهاتف: تفعله أنت من خيارات المطور وتوافق على الكمبيوتر، ودونه لا يستطيع البرنامج إدارة التطبيقات.",
+          "تصحيح الأخطاء اللاسلكي في الهاتف: اختياري، للاتصال عبر Wi-Fi بدل الكيبل.",
+          "التثبيت عبر USB في بعض الهواتف مثل شاومي: يطلبه الهاتف عند تثبيت ملفات APK أو استعادة التطبيقات.",
+          "الإنترنت: لمعرفة آخر إصدار من XQ55.com، ولتنزيل أداة ADB من Google بعد موافقتك إن لم توجد.",
+          "الشبكة المحلية: للاتصال بالهاتف عبر Wi-Fi فقط حين تختاره.",
+          "الملفات في الكمبيوتر: لحفظ الإعدادات والسجل والنسخ الاحتياطية وما تسحبه من الهاتف.",
+          "الملفات في الهاتف: لعرض المجلدات ونقل ما تختاره منها وإليها.",
+          "صلاحية المدير في ويندوز: لا يحتاجها البرنامج في عمله المعتاد، ويطلبها فقط إن وافقت على إصلاح تعريف USB."
+        ],
+        "en": [
+          "USB debugging on the phone: you turn it on in Developer options and allow the computer. Without it the program cannot manage apps.",
+          "Wireless debugging on the phone: optional, to connect over Wi-Fi instead of a cable.",
+          "Install via USB on some phones such as Xiaomi: the phone asks for it when installing APK files or restoring apps.",
+          "Internet: to learn the latest version from XQ55.com, and to download the ADB tool from Google, after you agree, if it is missing.",
+          "Local network: to connect to the phone over Wi-Fi, only when you choose it.",
+          "Files on the computer: to save the settings, the record, the backups and what you pull from the phone.",
+          "Files on the phone: to show folders and move the files you choose to and from them.",
+          "Administrator permission in Windows: not needed for normal use. It is requested only if you agree to repair the USB driver."
+        ]
+      }
     }
   ]
 }
