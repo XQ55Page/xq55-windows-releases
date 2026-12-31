@@ -62,19 +62,19 @@
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
         "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/icon.png",
-        "size": 15117,
-        "sha256": "9ff5016faa8be92732f15d15748dd0109df33191a7b23241393bb5ab83e63172"
+        "size": 34141,
+        "sha256": "00154522b6bd988cfb6178acdafe8f753006130aca3487d751615fe906334ba6"
       },
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/shot1.png",
-          "size": 173703,
-          "sha256": "0483a3b90bb31e37239665c19bde61b950d11099f8f2a4ce7988e67b6a1cbc3a"
+          "size": 199250,
+          "sha256": "3f379b8905133979ec472816c9b4b1b6becd899bd56ab8de2683164748f1fb70"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/shot2.png",
-          "size": 186650,
-          "sha256": "cf9768135be8528054ab0f195a8e486c1af76de3f27a409b91717f85c2d9ee7b"
+          "size": 230831,
+          "sha256": "a732e91ace09102714282186cb06f8e2abe789ac3dcf170a5f5b68c588370952"
         }
       ],
       "desc": {
