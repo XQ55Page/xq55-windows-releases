@@ -167,11 +167,11 @@
     {
       "id": "adb-manager",
       "name": "XQ55 ADB Manager",
-      "version": "1.53",
-      "file": "XQ55_ADB_Manager_1.53.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.53.zip",
-      "size": 4998719,
-      "sha256": "6fe305de6a202d39ae0782af810915183a309b9a495726f52ce91a0d62558bf2",
+      "version": "1.54",
+      "file": "XQ55_ADB_Manager_1.54.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.54.zip",
+      "size": 5116636,
+      "sha256": "be54a03445440a8df53860cebf67b12be11b70bc2cbfbd17a54030d1b9579a60",
       "run": "XQ55 ADB Manager.bat",
       "page": "https://xq55.com/xq55-adb-manager/",
       "icon": {
@@ -182,13 +182,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
-          "size": 250164,
-          "sha256": "aabd6df5ec3315343a616f935c7a501524d31a4168620b96ac4e34ca6d74636d"
+          "size": 517441,
+          "sha256": "6c83d364670b5003b80c95e24a51e2b8e8161a47fd729c2fcf86ee0edb72b823"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
-          "size": 265592,
-          "sha256": "fcff66aea81ac71fcedb3b4353e29a4e436cbeded5f19493d16d7b48c44f272d"
+          "size": 557652,
+          "sha256": "e86629e5c59657046dcd1ceab3343978cc02069874192d7157cc4460ee1fd229"
         }
       ],
       "desc": {
