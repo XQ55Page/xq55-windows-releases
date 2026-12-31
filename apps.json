@@ -3,13 +3,52 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.0.1",
-      "file": "XQ55_MyBox_Windows_1.0.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.0.1.zip",
-      "size": 91301,
-      "sha256": "e3fe9043afe6c417b0513f8b49b63dc243b69eeb4959d25fd02d1f27ac944e5b",
+      "version": "1.1",
+      "file": "XQ55_MyBox_Windows_1.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.1.zip",
+      "size": 77748,
+      "sha256": "7fac03ce17e9f013dd14fd87dda5242dc59bd7127d175b67438d89e50ca7f4b4",
       "run": "XQ55_MyBox_Windows.bat",
-      "page": ""
+      "page": "",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/icon.png",
+        "size": 11375,
+        "sha256": "696d859d6f98276bd3cf6a937042eb5f59b7a9dc32e823218e1c9e5ce9de3986"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot1.png",
+          "size": 86468,
+          "sha256": "3b4130ed6aa49ba0a184356316823d5f9740d0b7f6da536f4fc171c512d4a98d"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot2.png",
+          "size": 159467,
+          "sha256": "41ff0553b271faf7f718f3e0ca12ac1712f9815f51e1ed9d438c445c5412f737"
+        }
+      ],
+      "desc": {
+        "ar": "متجر برامج XQ55 لويندوز: يعرض كل برنامج بأيقونته وصوره وشرحه وأذوناته وخصوصيته، ويثبته ويحدثه ويحذفه بضغطة، ويحدث نفسه. لا يحتاج صلاحية المسؤول، ويرفض أي ملف لا تطابق بصمته القائمة.",
+        "en": "The XQ55 programs store for Windows: shows each program with its icon, screenshots, description, permissions and privacy, and installs, updates and removes it in one click. It updates itself, needs no administrator rights, and refuses any file whose fingerprint does not match the list."
+      },
+      "privacy": {
+        "ar": "لا يجمع أي بيانات عنك، ولا يرسلها، ولا إعلانات فيه ولا تحليلات.\nيتصل بالإنترنت عند فتحه، وعند تحديث القائمة، وعند تثبيت برنامج أو تحديثه فقط. يتصل بمستودع برامج XQ55 على GitHub وحده، عبر HTTPS، ليقرأ قائمة البرامج ويحمل ملفاتها وصورها.\nلا يحمل الطلب شيئا عنك. ويرى خادم GitHub عنوان IP كما يراه أي موقع تزوره، ولـ GitHub سياسته الخاصة.\nيحفظ في جهازك فقط: البرامج التي ثبتها وأرقام إصداراتها، واللغة والمظهر، وصور المتجر، وسجلا للأخطاء لا بيانات شخصية فيه.\nعند حذف برنامج يحذف مجلده واختصاره من جهازك.",
+        "en": "Collects no data about you and sends none. No ads, no analytics.\nGoes online only when you open it, refresh the list, or install or update a program. It connects only to the XQ55 programs repository on GitHub, over HTTPS, to read the list of programs and download their files and pictures.\nThe request carries nothing about you. GitHub's server sees your IP address, as any website you visit does, and GitHub has its own policies.\nKeeps on your device only: the programs it installed and their versions, your language and theme, the store pictures, and an error log with no personal data.\nRemoving a program deletes its folder and shortcut from your PC."
+      },
+      "permissions": {
+        "ar": [
+          "صلاحية المسؤول: لا يحتاجها، ولا يطلبها أبدا.",
+          "الإنترنت: ليقرأ قائمة البرامج ويحمل ملفاتها وصورها من مستودع برامج XQ55 على GitHub فقط، عبر HTTPS.",
+          "مجلد المستخدم: يثبت البرامج في AppData\\Local\\Programs\\XQ55، ويحفظ إعداداته وصور المتجر في مجلده.",
+          "قائمة ابدأ: ينشئ اختصارا لكل برنامج يثبته في مجلد XQ55، ويحذفه مع البرنامج."
+        ],
+        "en": [
+          "Administrator rights: not needed, and never asked for.",
+          "Internet: to read the list of programs and download their files and pictures from the XQ55 programs repository on GitHub only, over HTTPS.",
+          "Your user folder: installs programs in AppData\\Local\\Programs\\XQ55, and keeps its settings and store pictures in its own folder.",
+          "Start menu: creates a shortcut in the XQ55 folder for each program it installs, and removes it with the program."
+        ]
+      }
     },
     {
       "id": "speedup-windows",
