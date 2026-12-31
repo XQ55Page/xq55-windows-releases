@@ -53,11 +53,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.15",
-      "file": "XQ55_SpeedUp_Windows_1.15.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.15.zip",
-      "size": 1711685,
-      "sha256": "686e8dd207ae55c0f7c967bb609a27404b335037d7f15b38717ecea5a6bfd017",
+      "version": "1.16",
+      "file": "XQ55_SpeedUp_Windows_1.16.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.16.zip",
+      "size": 1716709,
+      "sha256": "d1ca99f56c511c67ec96c620c97070476e11a289eac09fb6133ce731fd319f69",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
