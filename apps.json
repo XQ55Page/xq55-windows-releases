@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.3.1",
-      "file": "XQ55_MyBox_Windows_1.3.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.3.1.zip",
-      "size": 84240,
-      "sha256": "6da9debc60445191f34881ee852e8cb6b17313fa06b1c1958cfd10c96c6aa7c9",
+      "version": "1.3.2",
+      "file": "XQ55_MyBox_Windows_1.3.2.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.3.2.zip",
+      "size": 85501,
+      "sha256": "e750436d62829023ae215ffb268d4254082bea5019b1563f9b738e4960791643",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
@@ -50,8 +50,8 @@
         ]
       },
       "changes": {
-        "ar": "أيقونة البرنامج في شريط مهام ويندوز بدل الصفحة البيضاء، وتثبيته على الشريط يفتح البرنامج نفسه.",
-        "en": "The program icon in the Windows taskbar instead of a blank page, and pinning it to the taskbar opens the program itself."
+        "ar": "يدعم وضع التباين العالي في ويندوز بألوان النظام، وملف التشغيل يستدعي أدوات ويندوز بمسارها الكامل.",
+        "en": "Supports Windows high contrast mode with the system colors, and the start file calls Windows tools by their full path."
       },
       "admin": false,
       "internet": true
