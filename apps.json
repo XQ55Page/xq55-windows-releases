@@ -120,19 +120,19 @@
       "run": "XQ55_PDF_Windows.bat",
       "icon": {
         "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/icon.png",
-        "size": 12299,
-        "sha256": "22c86eb357e2f77b33bddc69f6ae6a6f5787b48c7ad33831936e59aac876c28f"
+        "size": 28314,
+        "sha256": "4c3735fadaa6d63ba991659339eaa9a77be08fc7af1ed14071a89f390db80683"
       },
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/shot1.png",
-          "size": 68567,
-          "sha256": "1483889a1c10df98b5b60a7623210bb3cd7c8e577228f31101527fae987cec3a"
+          "size": 156843,
+          "sha256": "92e41ab590dc67eb6fc564d8aa11e6dde7ebe151d29bab4b8749ed0c13ad6d95"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/shot2.png",
-          "size": 108685,
-          "sha256": "dd59b955d97ba6119287f63a3f2d083e93aecf08285cfe0654a2ee49d9f197ec"
+          "size": 247126,
+          "sha256": "09adac0bff44b0f9935e040dc12641f066b3425ee4c5584e34f60f3c0ae1aebb"
         }
       ],
       "desc": {
