@@ -123,14 +123,14 @@
     {
       "id": "pdf-windows",
       "name": "XQ55 PDF Windows",
-      "version": "1.6.1",
-      "file": "XQ55_PDF_Windows_1.6.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.6.1.zip",
-      "size": 1134283,
-      "sha256": "8f21539dc2391395438f390a1d7c31296bb5ad4154ec2e5e23f298a148a9bf52",
+      "version": "1.6.2",
+      "file": "XQ55_PDF_Windows_1.6.2.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.6.2.zip",
+      "size": 1133802,
+      "sha256": "df931374a41abe61cd34a19b930748d3cd0834519cb075c7a247332964b03621",
       "changes": {
-        "ar": "إصلاح صفحة ناقصة بلا زر الحفظ، كانت تظهر أحيانا عند إضافة ملف في الصفحة الأولى ثم فتح ترتيب الصفحات أو تحرير النص أو التوقيع أو النماذج أو الحذف النهائي.",
-        "en": "Fixes an incomplete page with no save button that could appear when you added a file on the first page and then opened reorder pages, edit text, signature, forms or black out."
+        "ar": "للبرنامج هويته الخاصة في شريط المهام: يظهر باسمه وأيقونته لا جزءا من PowerShell، وتثبيته على الشريط يفتح البرنامج نفسه. وأدوات ويندوز تفتح بمسارها الكامل، فلا يعمل ملف آخر بالاسم نفسه.",
+        "en": "The program has its own identity on the taskbar: it shows its own name and icon instead of being part of PowerShell, and pinning it opens the program itself. Windows tools are started by their full path, so another file with the same name cannot run instead."
       },
       "admin": false,
       "internet": false,
