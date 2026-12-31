@@ -185,11 +185,11 @@
     {
       "id": "adb-manager",
       "name": "XQ55 ADB Manager",
-      "version": "1.54",
-      "file": "XQ55_ADB_Manager_1.54.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.54.zip",
-      "size": 5116636,
-      "sha256": "be54a03445440a8df53860cebf67b12be11b70bc2cbfbd17a54030d1b9579a60",
+      "version": "1.55",
+      "file": "XQ55_ADB_Manager_1.55.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.55.zip",
+      "size": 5119494,
+      "sha256": "15d354854a0988fbff08901556c7a641382cc7a6977bc7512072792c20dd84c5",
       "run": "XQ55 ADB Manager.bat",
       "page": "https://xq55.com/xq55-adb-manager/",
       "icon": {
@@ -200,13 +200,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
-          "size": 517441,
-          "sha256": "6c83d364670b5003b80c95e24a51e2b8e8161a47fd729c2fcf86ee0edb72b823"
+          "size": 519214,
+          "sha256": "0abf9440e9ae6dea04ff5fae2cf7957d36e508a188cdc2290c7feb0e47adbdcb"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
-          "size": 557652,
-          "sha256": "e86629e5c59657046dcd1ceab3343978cc02069874192d7157cc4460ee1fd229"
+          "size": 559824,
+          "sha256": "ee85d05108a36578c09abab9a437805c7082ecf0cfd24a02cfe8ee20ccf123ef"
         }
       ],
       "desc": {
@@ -238,7 +238,13 @@
           "Files on the phone: to show folders and move the files you choose to and from them.",
           "Administrator permission in Windows: not needed for normal use. It is requested only if you agree to repair the USB driver."
         ]
-      }
+      },
+      "changes": {
+        "ar": "زر «التطبيقات التي تعمل الآن» يعرض ما يعمل في جهازك من الأكثر استعمالا للرام إلى الأقل، مع أمان حذف كل تطبيق. ويتأكد البرنامج من توقيع Google على أداة ADB إن نزلها. وتثبيته على شريط المهام يفتح البرنامج نفسه. ويستعمل ألوان ويندوز عند التباين العالي، ولكل زر وخانة اسم لقارئ الشاشة. وتظهر كل الأزرار في الشاشات القصيرة.",
+        "en": "The Running apps button lists what is running on your device, from the most RAM to the least, with the delete safety of each app. The program checks the Google signature on the ADB tool if it downloads it. Pinning it to the taskbar opens the program itself. It uses the Windows colors in high contrast, and every button and field has a name for screen readers. All buttons are visible on short screens."
+      },
+      "admin": false,
+      "internet": true
     }
   ]
 }
