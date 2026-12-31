@@ -59,11 +59,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.16",
-      "file": "XQ55_SpeedUp_Windows_1.16.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.16.zip",
-      "size": 1716709,
-      "sha256": "d1ca99f56c511c67ec96c620c97070476e11a289eac09fb6133ce731fd319f69",
+      "version": "1.17",
+      "file": "XQ55_SpeedUp_Windows_1.17.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.17.zip",
+      "size": 1719020,
+      "sha256": "96d6b7f19f182ac0e29bd91709a19f7092a9ab7909dc388c9646fd71b03fa54b",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
@@ -114,8 +114,8 @@
         ]
       },
       "changes": {
-        "ar": "في الرئيسية ملخص لحالة جهازك. شارة موصى به على الخطوات الآمنة، وتطبيق الموصى به كله بضغطة. بحث واحد في الخطوات والتعديلات. عداد تقدم للعمليات الطويلة. لا تعديل إن فشلت نقطة الاستعادة إلا بموافقتك. ملف اختيارات تحفظه وتطبقه على جهاز آخر.",
-        "en": "Home shows a summary of your PC. Safe steps carry a Recommended badge, and all recommended steps apply with one click. One search across steps and tweaks. A progress count for long actions. No change runs if the restore point fails, unless you agree. A choices file you save and apply on another PC."
+        "ar": "إصلاحات أمان. سجل التراجع يكتب قبل التعديل، وإن انقطع التطبيق يعرض البرنامج التراجع عنه عند التشغيل. التراجع يرفض كل قيمة أو ملف لا يطابق التعديل نفسه، فلا يغير سجل معدل شيئا آخر في جهازك. أدوات ويندوز تشغل بمسارها الكامل. للبرنامج هويته وأيقونته في شريط المهام، ويستعمل ألوان ويندوز في مظهر التباين العالي.",
+        "en": "Security fixes. The undo record is written before each change, and if a change is cut off, the program offers to undo it at the next start. Undo refuses any value or file that does not match the change itself, so an edited history cannot change anything else on your PC. Windows tools run by their full path. The program has its own identity and icon on the taskbar, and uses the Windows colors in a contrast theme."
       },
       "admin": true,
       "internet": false
