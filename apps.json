@@ -112,7 +112,13 @@
           "MajorGeeks command files: run in a visible window after showing their content and your confirmation, with no automatic undo.",
           "Internet: the program does not need it."
         ]
-      }
+      },
+      "changes": {
+        "ar": "في الرئيسية ملخص لحالة جهازك. شارة موصى به على الخطوات الآمنة، وتطبيق الموصى به كله بضغطة. بحث واحد في الخطوات والتعديلات. عداد تقدم للعمليات الطويلة. لا تعديل إن فشلت نقطة الاستعادة إلا بموافقتك. ملف اختيارات تحفظه وتطبقه على جهاز آخر.",
+        "en": "Home shows a summary of your PC. Safe steps carry a Recommended badge, and all recommended steps apply with one click. One search across steps and tweaks. A progress count for long actions. No change runs if the restore point fails, unless you agree. A choices file you save and apply on another PC."
+      },
+      "admin": true,
+      "internet": false
     },
     {
       "id": "pdf-windows",
