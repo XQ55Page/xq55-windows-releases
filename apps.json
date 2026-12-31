@@ -128,6 +128,12 @@
       "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.6.1.zip",
       "size": 1134283,
       "sha256": "8f21539dc2391395438f390a1d7c31296bb5ad4154ec2e5e23f298a148a9bf52",
+      "changes": {
+        "ar": "إصلاح صفحة ناقصة بلا زر الحفظ، كانت تظهر أحيانا عند إضافة ملف في الصفحة الأولى ثم فتح ترتيب الصفحات أو تحرير النص أو التوقيع أو النماذج أو الحذف النهائي.",
+        "en": "Fixes an incomplete page with no save button that could appear when you added a file on the first page and then opened reorder pages, edit text, signature, forms or black out."
+      },
+      "admin": false,
+      "internet": false,
       "page": "",
       "run": "XQ55_PDF_Windows.bat",
       "icon": {
