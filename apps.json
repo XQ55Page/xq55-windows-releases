@@ -3,28 +3,28 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.1",
-      "file": "XQ55_MyBox_Windows_1.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.1.zip",
-      "size": 77748,
-      "sha256": "7fac03ce17e9f013dd14fd87dda5242dc59bd7127d175b67438d89e50ca7f4b4",
+      "version": "1.2",
+      "file": "XQ55_MyBox_Windows_1.2.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.2.zip",
+      "size": 79015,
+      "sha256": "9a539380defde2089c8136b72913b844015da5e518819354893867bbe88d701d",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
         "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/icon.png",
-        "size": 11375,
-        "sha256": "696d859d6f98276bd3cf6a937042eb5f59b7a9dc32e823218e1c9e5ce9de3986"
+        "size": 26085,
+        "sha256": "b948c5d6dd7a3fc0e45bfd12963078ed053de5e3e9be7781d16793a1227c4a26"
       },
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot1.png",
-          "size": 86468,
-          "sha256": "3b4130ed6aa49ba0a184356316823d5f9740d0b7f6da536f4fc171c512d4a98d"
+          "size": 196227,
+          "sha256": "24ad45433acf3529a2bc887775e665b33e01f7c888654d3d2bb3a6902ee0205b"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot2.png",
-          "size": 159467,
-          "sha256": "41ff0553b271faf7f718f3e0ca12ac1712f9815f51e1ed9d438c445c5412f737"
+          "size": 409283,
+          "sha256": "42161582868ea6c384ff174f0aaa6a24906044ad6ad84044bac95f0b2944554d"
         }
       ],
       "desc": {
