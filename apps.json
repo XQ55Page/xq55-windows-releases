@@ -1,6 +1,17 @@
 {
   "apps": [
     {
+      "id": "mybox-windows",
+      "name": "XQ55 My Box Windows",
+      "version": "1.0",
+      "file": "XQ55_MyBox_Windows_1.0.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.0.zip",
+      "size": 90593,
+      "sha256": "ee05639d14bf89e02a68b8d18dda8b8bb5f636573f95b3d73e39d6afe9aeddb7",
+      "run": "XQ55_MyBox_Windows.bat",
+      "page": ""
+    },
+    {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
       "version": "1.15",
