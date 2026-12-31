@@ -9,6 +9,16 @@
       "size": 1711685,
       "sha256": "686e8dd207ae55c0f7c967bb609a27404b335037d7f15b38717ecea5a6bfd017",
       "page": "https://xq55.com/xq55-speedup-windows/"
+    },
+    {
+      "id": "pdf-windows",
+      "name": "XQ55 PDF Windows",
+      "version": "1.5.1",
+      "file": "XQ55_PDF_Windows_1.5.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.5.1.zip",
+      "size": 1112177,
+      "sha256": "9cdf89da061f457f2904515d0bc280f1f47a2fb399061482138b954f0f453ee3",
+      "page": ""
     }
   ]
 }
