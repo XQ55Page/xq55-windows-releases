@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.3",
-      "file": "XQ55_MyBox_Windows_1.3.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.3.zip",
-      "size": 85262,
-      "sha256": "0494fd4820f14bb41e2347cbcfa2f1017c8e3ac720b5ac32515ab311f073e5cb",
+      "version": "1.3.1",
+      "file": "XQ55_MyBox_Windows_1.3.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.3.1.zip",
+      "size": 84240,
+      "sha256": "6da9debc60445191f34881ee852e8cb6b17313fa06b1c1958cfd10c96c6aa7c9",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
@@ -50,8 +50,8 @@
         ]
       },
       "changes": {
-        "ar": "تحديث الكل بضغطة، وتصفية البرامج والبحث فيها، وإلغاء التحميل، وحجم كل برنامج، وحقائق سريعة وما الجديد في التفاصيل، والتنقل بين الصور بالأسهم، والنافذة تتذكر مكانها، وأيقونته في شريط المهام.",
-        "en": "Update all in one click, filter and search programs, cancel a download, the size of each program, quick facts and what is new in the details, arrows between pictures, and the window remembers its place, and its icon in the taskbar."
+        "ar": "أيقونة البرنامج في شريط مهام ويندوز بدل الصفحة البيضاء، وتثبيته على الشريط يفتح البرنامج نفسه.",
+        "en": "The program icon in the Windows taskbar instead of a blank page, and pinning it to the taskbar opens the program itself."
       },
       "admin": false,
       "internet": true
