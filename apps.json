@@ -20,6 +20,17 @@
       "size": 1112177,
       "sha256": "9cdf89da061f457f2904515d0bc280f1f47a2fb399061482138b954f0f453ee3",
       "page": ""
+    },
+    {
+      "id": "adb-manager",
+      "name": "XQ55 ADB Manager",
+      "version": "1.53",
+      "file": "XQ55_ADB_Manager_1.53.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.53.zip",
+      "size": 4998719,
+      "sha256": "6fe305de6a202d39ae0782af810915183a309b9a495726f52ce91a0d62558bf2",
+      "run": "XQ55 ADB Manager.bat",
+      "page": "https://xq55.com/xq55-adb-manager/"
     }
   ]
 }
