@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "id": "speedup-windows",
+      "name": "XQ55 SpeedUp Windows",
+      "version": "1.15",
+      "file": "XQ55_SpeedUp_Windows_1.15.7z",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/releases/download/speedup-windows-1.15/XQ55_SpeedUp_Windows_1.15.7z",
+      "size": 984456,
+      "sha256": "969cb38543f7a6d36a3d3280fe14c1045ac5ded989c879b689ef535ad475d73d",
+      "page": "https://xq55.com/xq55-speedup-windows/"
+    }
+  ]
+}
