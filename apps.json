@@ -20,7 +20,54 @@
       "size": 1711685,
       "sha256": "686e8dd207ae55c0f7c967bb609a27404b335037d7f15b38717ecea5a6bfd017",
       "run": "XQ55_SpeedUp_Windows.bat",
-      "page": "https://xq55.com/xq55-speedup-windows/"
+      "page": "https://xq55.com/xq55-speedup-windows/",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/icon.png",
+        "size": 15117,
+        "sha256": "9ff5016faa8be92732f15d15748dd0109df33191a7b23241393bb5ab83e63172"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/shot1.png",
+          "size": 173703,
+          "sha256": "0483a3b90bb31e37239665c19bde61b950d11099f8f2a4ce7988e67b6a1cbc3a"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/speedup-windows/store/shot2.png",
+          "size": 186650,
+          "sha256": "cf9768135be8528054ab0f195a8e486c1af76de3f27a409b91717f85c2d9ee7b"
+        }
+      ],
+      "desc": {
+        "ar": "يخفف ويندوز 10 و11 ويسرعه بخطوات مقالات XQ55، ومعه أكثر من 260 تعديلا من حزمة MajorGeeks في 26 فئة. فيه قائمة تنفيذ سريع بضغطة واحدة، وتراجع دقيق عن كل تغيير، ونقطة استعادة قبل التطبيق.",
+        "en": "Lightens and speeds up Windows 10 and 11 with the steps of the XQ55 articles, plus more than 260 tweaks from the MajorGeeks pack in 26 categories. It has a one-click quick list, an exact undo for every change, and a restore point before applying."
+      },
+      "privacy": {
+        "ar": "لا يتصل البرنامج بالإنترنت، ولا يجمع أي بيانات، ولا يرسل شيئا، ولا يعمل في الخلفية بعد إغلاقه. يحفظ في مجلده داخل LOCALAPPDATA على جهازك فقط: سجل التغييرات للتراجع، وإعداداتك مثل اللغة والمظهر ومقاس النافذة، وقياسات الجهاز قبل التطبيق وبعده، وملف أخطاء محلي. لا يغادر شيء من ذلك جهازك. الروابط إلى المقالات تفتح في متصفحك حين تضغطها فقط.",
+        "en": "The program does not connect to the internet, collects no data, sends nothing, and does not run in the background after it is closed. It saves, only on your device in its folder under LOCALAPPDATA: the change history for undo, your settings such as language, theme and window size, device measurements before and after applying, and a local error log. None of this leaves your device. Links to the articles open in your browser only when you click them."
+      },
+      "permissions": {
+        "ar": [
+          "صلاحية المسؤول: لتعديل إعدادات النظام في الريجستري وإنشاء نقطة الاستعادة.",
+          "الريجستري: يكتب التعديلات التي تختارها فقط، ويحفظ القيمة السابقة لكل تغيير ليتراجع عنه.",
+          "نقطة الاستعادة: ينشئها قبل التطبيق، ويرفع حد نقطة كل 24 ساعة مؤقتا ثم يعيده كما كان.",
+          "الملفات: يكتب بياناته في مجلده داخل LOCALAPPDATA، وينسخ إلى سطح المكتب الاختصارات التي تطلبها.",
+          "أوامر النظام: schtasks و bcdedit و shutdown لقراءة الحالة وتنفيذ الإصلاحات وإعادة التشغيل بعد تأكيدك.",
+          "مستكشف الملفات: يعيد تشغيله حين يحتاج التعديل ذلك ليظهر أثره.",
+          "ملفات الأوامر من MajorGeeks: تعمل في نافذة ظاهرة بعد عرض محتواها وتأكيدك، ولا تراجع آلي لها.",
+          "الإنترنت: لا يحتاجه البرنامج."
+        ],
+        "en": [
+          "Administrator rights: to change system settings in the registry and to create a restore point.",
+          "Registry: writes only the tweaks you choose, and saves the previous value of every change so it can undo it.",
+          "Restore point: creates one before applying, and lifts the once every 24 hours limit for a moment, then restores it.",
+          "Files: writes its data in its folder under LOCALAPPDATA, and copies the shortcuts you ask for to the desktop.",
+          "System commands: schtasks, bcdedit and shutdown, to read the state, run fixes and restart after you confirm.",
+          "File Explorer: restarts it when a tweak needs that to take effect.",
+          "MajorGeeks command files: run in a visible window after showing their content and your confirmation, with no automatic undo.",
+          "Internet: the program does not need it."
+        ]
+      }
     },
     {
       "id": "pdf-windows",
