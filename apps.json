@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.2",
-      "file": "XQ55_MyBox_Windows_1.2.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.2.zip",
-      "size": 79015,
-      "sha256": "9a539380defde2089c8136b72913b844015da5e518819354893867bbe88d701d",
+      "version": "1.2.1",
+      "file": "XQ55_MyBox_Windows_1.2.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.2.1.zip",
+      "size": 79175,
+      "sha256": "03361128ab55edb6d00fbf5aaf4294ae9309bf475add748ec4825a4cd48daba6",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
