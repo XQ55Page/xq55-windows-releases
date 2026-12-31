@@ -8,6 +8,7 @@
       "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.15.zip",
       "size": 1711685,
       "sha256": "686e8dd207ae55c0f7c967bb609a27404b335037d7f15b38717ecea5a6bfd017",
+      "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/"
     },
     {
