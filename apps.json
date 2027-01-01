@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.4.1",
-      "file": "XQ55_MyBox_Windows_1.4.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.4.1.zip",
-      "size": 92871,
-      "sha256": "077b3f9b839148107401045a232333442ece702da25c80dcec4e3374550f7631",
+      "version": "1.5",
+      "file": "XQ55_MyBox_Windows_1.5.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.5.zip",
+      "size": 97708,
+      "sha256": "3cb1960e5133b7aaf9fb19502b70914e741d7cebc3acbab02de5a5df1dea147c",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
@@ -18,13 +18,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot1.png",
-          "size": 244208,
-          "sha256": "e2fe6ddea616d4c3a7c8ad87aa28f8cbdf6d4bd7902049ba9d0c5d4b46310722"
+          "size": 101207,
+          "sha256": "232527102294db7365d427307629cc4aa9bdf9a600c3435e20ea9238822ab308"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/mybox-windows/store/shot2.png",
-          "size": 395398,
-          "sha256": "9f44c292692b07045f54d73f1240967095b307cbfab2a658c9610c1773eb9729"
+          "size": 226683,
+          "sha256": "954e59ed4cd3683b22d6f806f0f85e4a96a55fe17f61ef1c8bf1f6504973e5cf"
         }
       ],
       "desc": {
@@ -50,8 +50,8 @@
         ]
       },
       "changes": {
-        "ar": "حذف البرنامج نفسه من زر الحذف مع بقاء البرامج التي ثبتها، وسجل بلا مجلد المستخدم ولا اسمه، وشرح السبب إن كان PowerShell مقيدا بسياسة الجهاز.",
-        "en": "Remove the program itself from its remove button while the programs it installed stay, a log without your user folder or name, and a clear reason if a device policy restricts PowerShell."
+        "ar": "شكل ويندوز 11: أسطح محايدة وزوايا أخف وخط أوضح، والمظهر فاتح أو داكن أو حسب ويندوز، ونوافذ سؤال بأزرار واضحة، وأيقونات ويندوز 11.",
+        "en": "The Windows 11 look: neutral surfaces, lighter corners and clearer text, a light, dark or Windows theme, clear question buttons, and Windows 11 icons."
       },
       "admin": false,
       "internet": true
