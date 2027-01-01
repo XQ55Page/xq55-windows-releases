@@ -185,11 +185,11 @@
     {
       "id": "adb-manager",
       "name": "XQ55 ADB Manager",
-      "version": "1.55",
-      "file": "XQ55_ADB_Manager_1.55.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.55.zip",
-      "size": 5119494,
-      "sha256": "15d354854a0988fbff08901556c7a641382cc7a6977bc7512072792c20dd84c5",
+      "version": "1.56",
+      "file": "XQ55_ADB_Manager_1.56.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.56.zip",
+      "size": 5131334,
+      "sha256": "2e28cfaaf58ed8cc4978edd2d641c493db24a9d15dd387678cad0ff212850d92",
       "run": "XQ55 ADB Manager.bat",
       "page": "https://xq55.com/xq55-adb-manager/",
       "icon": {
@@ -200,13 +200,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
-          "size": 519214,
-          "sha256": "0abf9440e9ae6dea04ff5fae2cf7957d36e508a188cdc2290c7feb0e47adbdcb"
+          "size": 517739,
+          "sha256": "7a53a009f868859c9347e03d0acbad4232cd567162dda9b0573a7b9bdf42ccf2"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
-          "size": 559824,
-          "sha256": "ee85d05108a36578c09abab9a437805c7082ecf0cfd24a02cfe8ee20ccf123ef"
+          "size": 558802,
+          "sha256": "16964749e38d2fdd8571a057325b938187c7181b23ceeb54a168d549986181a5"
         }
       ],
       "desc": {
@@ -240,8 +240,8 @@
         ]
       },
       "changes": {
-        "ar": "زر «التطبيقات التي تعمل الآن» يعرض ما يعمل في جهازك من الأكثر استعمالا للرام إلى الأقل، مع أمان حذف كل تطبيق. ويتأكد البرنامج من توقيع Google على أداة ADB إن نزلها. وتثبيته على شريط المهام يفتح البرنامج نفسه. ويستعمل ألوان ويندوز عند التباين العالي، ولكل زر وخانة اسم لقارئ الشاشة. وتظهر كل الأزرار في الشاشات القصيرة.",
-        "en": "The Running apps button lists what is running on your device, from the most RAM to the least, with the delete safety of each app. The program checks the Google signature on the ADB tool if it downloads it. Pinning it to the taskbar opens the program itself. It uses the Windows colors in high contrast, and every button and field has a name for screen readers. All buttons are visible on short screens."
+        "ar": "اختيار مقاس ما بداخل النافذة من زر الخيارات: تلقائي حسب شاشتك، أو لشاشة HD أو FHD أو QHD أو 4K، أو نسبة من 80% إلى 200%. ويتغير أيضا بـ Ctrl مع + و - و 0، ويتذكره البرنامج. وترتيب ثابت للنافذة عند تكبيرها وتصغيرها، فلا يختفي زر ولا يتراكب شيء، وإن ضاق الارتفاع تُمرَّر النافذة.",
+        "en": "Choose the size of what is inside the window from the Options button: automatic for your screen, for an HD, FHD, QHD or 4K screen, or from 80% to 200%. Ctrl with + and - and 0 changes it too, and the program remembers it. The window keeps a steady layout when it grows or shrinks, so no button disappears and nothing overlaps, and a short window scrolls."
       },
       "admin": false,
       "internet": true
