@@ -123,14 +123,14 @@
     {
       "id": "pdf-windows",
       "name": "XQ55 PDF Windows",
-      "version": "1.8.1",
-      "file": "XQ55_PDF_Windows_1.8.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.8.1.zip",
-      "size": 1157617,
-      "sha256": "17bfbb772571a83b8c41bfe449748ef3f927c2b0e635557c41b51b55c4769050",
+      "version": "1.8.2",
+      "file": "XQ55_PDF_Windows_1.8.2.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.8.2.zip",
+      "size": 1158153,
+      "sha256": "638dbd5edb4892af532946ff7b344f0e87db0181957cd2128bcc56ba2d926151",
       "changes": {
-        "ar": "إصلاح شكل قائمة المقاس على ويندوز: خطان أزرقان حول علامة الاختيار، ونصوص مرتفعة عن وسط الصف، واختصار مقلوب في العربية. وأصلح ترتيب الكلمات في خانة نوع الملفات حين يكون ويندوز بالإنجليزية. وجربت أدوات البرنامج على ويندوز.",
-        "en": "Fixed how the Size menu looks on Windows: two blue lines around the check mark, text sitting above the middle of its row, and a reversed shortcut in Arabic. Fixed the word order of the Arabic file type box on English Windows. The tools were tested on Windows."
+        "ar": "نقطتا الياء في آخر الكلمة تظهران كاملتين في عناوين الصفحات وعلى الشاشات المكبرة. وشرح الزر يختفي دفعة واحدة، فلا يأخذ نقرة الزر المجاور. واللوحات ترسم كاملة عند تغيير عرض النافذة.",
+        "en": "The dots of the Arabic letter yaa at the end of a word now show in full, in page titles and on scaled screens. Button tips close at once, so they no longer take a click from the next button. Panels are redrawn in full when the window width changes."
       },
       "admin": false,
       "internet": false,
@@ -144,13 +144,18 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/shot1.png",
-          "size": 188248,
-          "sha256": "f6594ba2a23da7e03c881e2570284ebf4fd10314241f9b625d07ac1cca36ffae"
+          "size": 121004,
+          "sha256": "f085a968996c46558b0c30de25a4228b0687aa26158d9320e522ae96f09734eb"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/shot2.png",
-          "size": 291193,
-          "sha256": "d9327f964dd54b76bc5493ab08f4a5b523515f5139663ae43bb1c7d61c6cf297"
+          "size": 181351,
+          "sha256": "2efa0a0fb26f0546e7e2a0e0ac2d97ccfe816094b97612e7b806185a69376516"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/pdf-windows/store/shot3.png",
+          "size": 204301,
+          "sha256": "152d2d6873c1c2d482f6db058003be7d5d724bf889492b91f06e33915f3cc459"
         }
       ],
       "desc": {
