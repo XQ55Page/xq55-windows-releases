@@ -123,14 +123,14 @@
     {
       "id": "pdf-windows",
       "name": "XQ55 PDF Windows",
-      "version": "1.8",
-      "file": "XQ55_PDF_Windows_1.8.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.8.zip",
-      "size": 1156870,
-      "sha256": "a52ddf7d0dc62b1f21f00057c405063ad7c72d8a227b032ca79d9b934571eb6f",
+      "version": "1.8.1",
+      "file": "XQ55_PDF_Windows_1.8.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.8.1.zip",
+      "size": 1157617,
+      "sha256": "17bfbb772571a83b8c41bfe449748ef3f927c2b0e635557c41b51b55c4769050",
       "changes": {
-        "ar": "شكل البرنامج بمقاييس ويندوز 11 في الزوايا والمسافات وألوان الحالات. المظهر ثلاثة خيارات: فاتح وداكن وحسب ويندوز، والأخير يتبدل مع جهازك فورا دون أن يضيع ما تكتبه، ومن سبق له استعمال البرنامج يبقى مظهره كما هو. الإعدادات أوضح، وخطأ الخانة يكتب تحتها، وزر الحذف ليس الاختيار الجاهز. وأصلح صندوق فارغ كان يظهر في نوافذ السؤال.",
-        "en": "The program now uses the Windows 11 measures for corners, spacing and status colors. Appearance has three choices: light, dark, and Follow Windows, which changes with your PC right away without losing what you are typing. If you have used the program before, your appearance stays as it was. Settings are clearer, a mistake in a field is written under it, and the delete button is never the ready choice. Fixed an empty box that appeared in question windows."
+        "ar": "إصلاح شكل قائمة المقاس على ويندوز: خطان أزرقان حول علامة الاختيار، ونصوص مرتفعة عن وسط الصف، واختصار مقلوب في العربية. وأصلح ترتيب الكلمات في خانة نوع الملفات حين يكون ويندوز بالإنجليزية. وجربت أدوات البرنامج على ويندوز.",
+        "en": "Fixed how the Size menu looks on Windows: two blue lines around the check mark, text sitting above the middle of its row, and a reversed shortcut in Arabic. Fixed the word order of the Arabic file type box on English Windows. The tools were tested on Windows."
       },
       "admin": false,
       "internet": false,
@@ -155,7 +155,7 @@
       ],
       "desc": {
         "ar": "يحول ملفات PDF إلى Word وملفات Word إلى PDF داخل جهازك، وأهم ما فيه العربية: اتجاه النص وترتيب الكلمات والجداول. ومعه أدوات لدمج الملفات وتقسيمها، وترتيب الصفحات وتدويرها وحذفها، وتصغير الحجم، والترقيم، والعلامة المائية، وتحويل الصور، وتحرير النص، والتوقيع المرسوم، وتعبئة النماذج، وحماية الملف بكلمة مرور وإزالتها، والحذف النهائي، وإزالة البيانات المخفية، وقص الهوامش. يعمل بالعربية والإنجليزية، مجاني وبلا إعلانات، ولا يغير ملفك الأصلي. التصاميم المعقدة قد يختلف شكلها، والصفحات المصورة تحتاج إلى حزمة التعرف على النص العربي. يعمل على ويندوز 10 و 11 بنظام 64 بت.",
-        "en": "Converts PDF to Word and Word to PDF on your PC, with a focus on Arabic: text direction, word order and tables. It also merges and splits files, reorders, rotates and deletes pages, compresses, adds page numbers and watermarks, converts images, edits text, places a drawn signature, fills in forms, adds and removes passwords, blacks out content for good, removes hidden data and crops margins. In Arabic and English, free, with no ads, and it never changes your original file. Complex designs may look different, and scanned Arabic pages need the Arabic text recognition pack. For 64-bit Windows 10 and 11."
+        "en": "Converts PDF to Word and Word to PDF on your PC, with a focus on Arabic: text direction, word order and tables. It also merges and splits files, reorders, rotates and deletes pages, compresses, adds page numbers and watermarks, converts images, edits text, places a drawn signature, fills in forms, adds and removes passwords, blacks out content for good, removes hidden data and crops margins. Arabic and English, free, no ads, and it never changes your original file. Complex designs may look different. Scanned Arabic pages need the Arabic text recognition pack. For 64-bit Windows 10 and 11."
       },
       "privacy": {
         "ar": "لا يجمع البرنامج أي بيانات ولا يرسل ملفاتك إلى أي مكان. كل العمل يتم داخل جهازك، ولا يعمل البرنامج بعد إغلاقه.\nما يحفظه في جهازك: الإعدادات، وهي اللغة والمظهر ومقاس الواجهة ومكان الحفظ ومقاس النافذة، في settings.json. وأسماء آخر أربعة ملفات أنتجها البرنامج وأماكنها في recent.json، ويمكنك مسحها أو إيقاف حفظها. وسجل الأخطاء في log.txt، ولا تكتب فيه أسماء ملفاتك. وإن ثبت حزمة العربية حفظ ما أضيف في ocr.json حتى تستطيع التراجع. كلها في المجلد XQ55 PDF Windows داخل LOCALAPPDATA، وحذف المجلد يمسحها.\nأثناء العمل توضع نسخ مؤقتة من ملفاتك في المجلد نفسه ثم تحذف. إن توقف البرنامج فجأة حذفت عند تشغيله التالي. رسم التوقيع يبقى حتى تغلق البرنامج، ولا يحفظ وحده. كلمات المرور لا تحفظ ولا تسجل، وتمسح من البرنامج عند الخروج من الأداة.\nالإنترنت: لا يتصل البرنامج بالإنترنت أثناء العمل. إن طلبت حزمة التعرف على النص العربي نزلها ويندوز من Microsoft. وزر الموقع يفتح XQ55.com في متصفحك. وإن استعمل البرنامج Microsoft Word المثبت في جهازك، فاتصال Word تحكمه إعداداته.",
