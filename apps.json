@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.5",
-      "file": "XQ55_MyBox_Windows_1.5.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.5.zip",
-      "size": 97708,
-      "sha256": "3cb1960e5133b7aaf9fb19502b70914e741d7cebc3acbab02de5a5df1dea147c",
+      "version": "1.5.1",
+      "file": "XQ55_MyBox_Windows_1.5.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.5.1.zip",
+      "size": 100038,
+      "sha256": "a1aa17e67a85a0c9e0b0cd53b7b640ddda6ddbdb9c6a4b757aa4f6ec27e8e68a",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
@@ -50,8 +50,8 @@
         ]
       },
       "changes": {
-        "ar": "شكل ويندوز 11: أسطح محايدة وزوايا أخف وخط أوضح، والمظهر فاتح أو داكن أو حسب ويندوز، ونوافذ سؤال بأزرار واضحة، وأيقونات ويندوز 11.",
-        "en": "The Windows 11 look: neutral surfaces, lighter corners and clearer text, a light, dark or Windows theme, clear question buttons, and Windows 11 icons."
+        "ar": "إصلاحات وجدها أول اختبار على ويندوز حقيقي x64 و ARM: لا شريط أفقي في النافذة الضيقة، وأيقونة البحث صحيحة بالعربية، وقوائم داكنة في المظهر الداكن، وعلامة اختيار واضحة، واختصارات لا تنقلب، وحواف تبقى سليمة حين يتغير عرض النافذة، وتلميحات بلا تلاشٍ.",
+        "en": "Fixes found by the first test on real Windows x64 and ARM: no horizontal scrollbar in a narrow window, a correct Arabic search icon, dark menus in the dark theme, a clear check mark, shortcuts that keep their order, clean edges when the window width changes, and tooltips without fading."
       },
       "admin": false,
       "internet": true
