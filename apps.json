@@ -59,11 +59,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.18",
-      "file": "XQ55_SpeedUp_Windows_1.18.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.18.zip",
-      "size": 1722507,
-      "sha256": "b69feeb37bc18fe872e5ee0fc20b47d3b77b26339e26d89d3330de28fe9f60e8",
+      "version": "1.18.1",
+      "file": "XQ55_SpeedUp_Windows_1.18.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.18.1.zip",
+      "size": 1723175,
+      "sha256": "379cf42483e01d7bcd945109f4422e76aa738d5c36bc675adb0ce126b49febb3",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
@@ -114,8 +114,8 @@
         ]
       },
       "changes": {
-        "ar": "زر المقاس في الشريط الجانبي: تلقائي أو HD أو FHD أو QHD أو 4K أو نسبة من 80% إلى 200%، ومعه Ctrl مع + و - و 0. المقاس يغير ما داخل النافذة، ومقاس النافذة يتبع دقة الشاشة وحدها. الصفحة وشريط الحالة على حافتي عمود واحد، وفي النافذة الضيقة يصير الشريط الجانبي أيقونات وتنزل الأزرار إلى سطر تال.",
-        "en": "A Size button in the side bar: automatic, HD, FHD, QHD, 4K, or a percentage from 80% to 200%, with Ctrl and +, - and 0. The size changes what is inside the window, and the window size follows the screen scaling only. The page and the status bar share the edges of one column, and in a narrow window the side bar turns into icons and buttons move to the next line."
+        "ar": "لا يظهر شريط تمرير أفقي في الشريط الجانبي في النافذة القصيرة، ولا يعاد بناء الواجهة والنافذة مصغرة إلى شريط المهام، ويبقى مكان القراءة عند تغيير المقاس، ولا يتغير المقاس أثناء عمل جار.",
+        "en": "No sideways scrollbar in the side bar of a short window, no rebuild while the window is minimized to the taskbar, the reading place stays when the size changes, and the size does not change while a task runs."
       },
       "admin": true,
       "internet": false
