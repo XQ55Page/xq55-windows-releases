@@ -185,11 +185,11 @@
     {
       "id": "adb-manager",
       "name": "XQ55 ADB Manager",
-      "version": "1.56",
-      "file": "XQ55_ADB_Manager_1.56.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.56.zip",
-      "size": 5131334,
-      "sha256": "2e28cfaaf58ed8cc4978edd2d641c493db24a9d15dd387678cad0ff212850d92",
+      "version": "1.57",
+      "file": "XQ55_ADB_Manager_1.57.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.57.zip",
+      "size": 5145330,
+      "sha256": "52a004d0e51a014b8dc04b707af3922acc40d8e2f57b01076659fced85bc0848",
       "run": "XQ55 ADB Manager.bat",
       "page": "https://xq55.com/xq55-adb-manager/",
       "icon": {
@@ -200,13 +200,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
-          "size": 517739,
-          "sha256": "7a53a009f868859c9347e03d0acbad4232cd567162dda9b0573a7b9bdf42ccf2"
+          "size": 485162,
+          "sha256": "98bc1bb967ae8e58aa0c921f10ae85fb9a2e185c808af733ec6881a23be30ea5"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
-          "size": 558802,
-          "sha256": "16964749e38d2fdd8571a057325b938187c7181b23ceeb54a168d549986181a5"
+          "size": 528981,
+          "sha256": "40d7fe95f8fb4b23df8d23631d9cafcf70c1e01163d1631805ba22241b80105e"
         }
       ],
       "desc": {
@@ -240,8 +240,8 @@
         ]
       },
       "changes": {
-        "ar": "اختيار مقاس ما بداخل النافذة من زر الخيارات: تلقائي حسب شاشتك، أو لشاشة HD أو FHD أو QHD أو 4K، أو نسبة من 80% إلى 200%. ويتغير أيضا بـ Ctrl مع + و - و 0، ويتذكره البرنامج. وترتيب ثابت للنافذة عند تكبيرها وتصغيرها، فلا يختفي زر ولا يتراكب شيء، وإن ضاق الارتفاع تُمرَّر النافذة.",
-        "en": "Choose the size of what is inside the window from the Options button: automatic for your screen, for an HD, FHD, QHD or 4K screen, or from 80% to 200%. Ctrl with + and - and 0 changes it too, and the program remembers it. The window keeps a steady layout when it grows or shrinks, so no button disappears and nothing overlaps, and a short window scrolls."
+        "ar": "شكل ويندوز 11: زوايا أقل استدارة، ومسافات وأزرار بقياس واحد، وقوائم بشكل قوائم ويندوز. وأزرار الأسئلة تحمل اسم الفعل نفسه مثل «حذف» و«إلغاء» بدل «نعم» و«لا»، والاختيار يبدأ من الإلغاء. والرسائل الطويلة تُختصر وتبقى كاملة في السجل. ونافذة الصلاحيات تعمل بمفتاح المسافة، وأيقونة أوضح في شريط المهام عند تكبير الشاشة.",
+        "en": "The Windows 11 look: smaller corners, even spacing and button sizes, and menus like those of Windows. The buttons of a question name the action, such as Delete and Cancel, instead of Yes and No, and the focus starts on Cancel. Long messages are shortened and stay complete in the log. The permissions window works with the Space key, and the taskbar icon is clearer on scaled screens."
       },
       "admin": false,
       "internet": true
