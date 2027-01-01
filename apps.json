@@ -123,14 +123,14 @@
     {
       "id": "pdf-windows",
       "name": "XQ55 PDF Windows",
-      "version": "1.7",
-      "file": "XQ55_PDF_Windows_1.7.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.7.zip",
-      "size": 1140764,
-      "sha256": "5d15fd516ac571d61c14d360e1e5842bc3fbbe4e97db19756246831c689fbf06",
+      "version": "1.8",
+      "file": "XQ55_PDF_Windows_1.8.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/pdf-windows/XQ55_PDF_Windows_1.8.zip",
+      "size": 1156870,
+      "sha256": "a52ddf7d0dc62b1f21f00057c405063ad7c72d8a227b032ca79d9b934571eb6f",
       "changes": {
-        "ar": "زر المقاس يكبر الواجهة أو يصغرها، ويختار وحده ما يناسب شاشتك. أجزاء الصفحة كلها والتذييل على حافتين واحدة. والنافذة تصغر أكثر من قبل، فيصير الشريط الجانبي أيقونات وتنزل الأزرار إلى سطر تال دون أن تتراكب أو يقطع نصها.",
-        "en": "The Size button makes the interface bigger or smaller, and picks what suits your screen by itself. All parts of a page and the footer share the same two edges. The window can be made smaller than before: the side bar turns into icons and buttons move to the next line, without overlapping or cutting their text."
+        "ar": "شكل البرنامج بمقاييس ويندوز 11 في الزوايا والمسافات وألوان الحالات. المظهر ثلاثة خيارات: فاتح وداكن وحسب ويندوز، والأخير يتبدل مع جهازك فورا دون أن يضيع ما تكتبه، ومن سبق له استعمال البرنامج يبقى مظهره كما هو. الإعدادات أوضح، وخطأ الخانة يكتب تحتها، وزر الحذف ليس الاختيار الجاهز. وأصلح صندوق فارغ كان يظهر في نوافذ السؤال.",
+        "en": "The program now uses the Windows 11 measures for corners, spacing and status colors. Appearance has three choices: light, dark, and Follow Windows, which changes with your PC right away without losing what you are typing. If you have used the program before, your appearance stays as it was. Settings are clearer, a mistake in a field is written under it, and the delete button is never the ready choice. Fixed an empty box that appeared in question windows."
       },
       "admin": false,
       "internet": false,
