@@ -3,11 +3,11 @@
     {
       "id": "mybox-windows",
       "name": "XQ55 My Box Windows",
-      "version": "1.4",
-      "file": "XQ55_MyBox_Windows_1.4.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.4.zip",
-      "size": 89200,
-      "sha256": "8fd4f918a700d0b415f34d1ae7894e023be7ac2a8e9cb014da4aeba3445e40de",
+      "version": "1.4.1",
+      "file": "XQ55_MyBox_Windows_1.4.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/mybox-windows/XQ55_MyBox_Windows_1.4.1.zip",
+      "size": 92871,
+      "sha256": "077b3f9b839148107401045a232333442ece702da25c80dcec4e3374550f7631",
       "run": "XQ55_MyBox_Windows.bat",
       "page": "",
       "icon": {
@@ -50,8 +50,8 @@
         ]
       },
       "changes": {
-        "ar": "ترتيب ثابت عند تكبير النافذة وتصغيرها، وزر «المقاس»: تلقائي، أو لشاشة HD أو FHD أو QHD أو 4K، أو نسبة يدوية، مع Ctrl و + و - للتكبير والتصغير.",
-        "en": "A steady layout when you resize the window, and a Size button: automatic, or for an HD, FHD, QHD or 4K screen, or a manual size, with Ctrl and + or - to zoom."
+        "ar": "حذف البرنامج نفسه من زر الحذف مع بقاء البرامج التي ثبتها، وسجل بلا مجلد المستخدم ولا اسمه، وشرح السبب إن كان PowerShell مقيدا بسياسة الجهاز.",
+        "en": "Remove the program itself from its remove button while the programs it installed stay, a log without your user folder or name, and a clear reason if a device policy restricts PowerShell."
       },
       "admin": false,
       "internet": true
