@@ -59,11 +59,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.17",
-      "file": "XQ55_SpeedUp_Windows_1.17.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.17.zip",
-      "size": 1719020,
-      "sha256": "96d6b7f19f182ac0e29bd91709a19f7092a9ab7909dc388c9646fd71b03fa54b",
+      "version": "1.18",
+      "file": "XQ55_SpeedUp_Windows_1.18.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.18.zip",
+      "size": 1722507,
+      "sha256": "b69feeb37bc18fe872e5ee0fc20b47d3b77b26339e26d89d3330de28fe9f60e8",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
@@ -114,8 +114,8 @@
         ]
       },
       "changes": {
-        "ar": "إصلاحات أمان. سجل التراجع يكتب قبل التعديل، وإن انقطع التطبيق يعرض البرنامج التراجع عنه عند التشغيل. التراجع يرفض كل قيمة أو ملف لا يطابق التعديل نفسه، فلا يغير سجل معدل شيئا آخر في جهازك. أدوات ويندوز تشغل بمسارها الكامل. للبرنامج هويته وأيقونته في شريط المهام، ويستعمل ألوان ويندوز في مظهر التباين العالي.",
-        "en": "Security fixes. The undo record is written before each change, and if a change is cut off, the program offers to undo it at the next start. Undo refuses any value or file that does not match the change itself, so an edited history cannot change anything else on your PC. Windows tools run by their full path. The program has its own identity and icon on the taskbar, and uses the Windows colors in a contrast theme."
+        "ar": "زر المقاس في الشريط الجانبي: تلقائي أو HD أو FHD أو QHD أو 4K أو نسبة من 80% إلى 200%، ومعه Ctrl مع + و - و 0. المقاس يغير ما داخل النافذة، ومقاس النافذة يتبع دقة الشاشة وحدها. الصفحة وشريط الحالة على حافتي عمود واحد، وفي النافذة الضيقة يصير الشريط الجانبي أيقونات وتنزل الأزرار إلى سطر تال.",
+        "en": "A Size button in the side bar: automatic, HD, FHD, QHD, 4K, or a percentage from 80% to 200%, with Ctrl and +, - and 0. The size changes what is inside the window, and the window size follows the screen scaling only. The page and the status bar share the edges of one column, and in a narrow window the side bar turns into icons and buttons move to the next line."
       },
       "admin": true,
       "internet": false
