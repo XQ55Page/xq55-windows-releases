@@ -190,11 +190,11 @@
     {
       "id": "adb-manager",
       "name": "XQ55 ADB Manager",
-      "version": "1.57",
-      "file": "XQ55_ADB_Manager_1.57.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.57.zip",
-      "size": 5145330,
-      "sha256": "52a004d0e51a014b8dc04b707af3922acc40d8e2f57b01076659fced85bc0848",
+      "version": "1.58",
+      "file": "XQ55_ADB_Manager_1.58.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/adb-manager/XQ55_ADB_Manager_1.58.zip",
+      "size": 5145760,
+      "sha256": "890c449fb68ee5246075e8dbae1b8d9f0ea8db7d093c0ad08786a5722caa140a",
       "run": "XQ55 ADB Manager.bat",
       "page": "https://xq55.com/xq55-adb-manager/",
       "icon": {
@@ -205,13 +205,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot1.png",
-          "size": 485162,
-          "sha256": "98bc1bb967ae8e58aa0c921f10ae85fb9a2e185c808af733ec6881a23be30ea5"
+          "size": 483639,
+          "sha256": "ac3976f5416ebade26ba27801565d6dbe8a90c7e55098df67718a885a1f2f600"
         },
         {
           "url": "https://raw.githubusercontent.com/XQ55Page/xq55-windows-releases/main/adb-manager/store/shot2.png",
-          "size": 528981,
-          "sha256": "40d7fe95f8fb4b23df8d23631d9cafcf70c1e01163d1631805ba22241b80105e"
+          "size": 529062,
+          "sha256": "00f14d4450e0d121f5132e5545b5c4f58c94d6596d9d48ae58fcd28e47d37980"
         }
       ],
       "desc": {
@@ -245,8 +245,8 @@
         ]
       },
       "changes": {
-        "ar": "شكل ويندوز 11: زوايا أقل استدارة، ومسافات وأزرار بقياس واحد، وقوائم بشكل قوائم ويندوز. وأزرار الأسئلة تحمل اسم الفعل نفسه مثل «حذف» و«إلغاء» بدل «نعم» و«لا»، والاختيار يبدأ من الإلغاء. والرسائل الطويلة تُختصر وتبقى كاملة في السجل. ونافذة الصلاحيات تعمل بمفتاح المسافة، وأيقونة أوضح في شريط المهام عند تكبير الشاشة.",
-        "en": "The Windows 11 look: smaller corners, even spacing and button sizes, and menus like those of Windows. The buttons of a question name the action, such as Delete and Cancel, instead of Yes and No, and the focus starts on Cancel. Long messages are shortened and stay complete in the log. The permissions window works with the Space key, and the taskbar icon is clearer on scaled screens."
+        "ar": "إصلاحات بعد اختبار البرنامج على ويندوز 11: شرح الزر يختفي فورا فلا يأخذ نقرة الزر المجاور. وآخر سطر عربي في السجل يظهر بترتيبه الصحيح من البداية. وأسماء أنواع الملفات سليمة الترتيب في نوافذ الفتح والحفظ. ومقبض الفاصل يبقى في الوسط عند تغيير عرض النافذة.",
+        "en": "Repairs after a test on Windows 11: the hint of a button closes at once, so it no longer takes the click of the button next to it. The last Arabic line of the log is in the right order from the start. The names of file types are in the right order in the open and save windows. The grip of the divider stays in the middle when the window changes its width."
       },
       "admin": false,
       "internet": true
