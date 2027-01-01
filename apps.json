@@ -59,11 +59,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.18.1",
-      "file": "XQ55_SpeedUp_Windows_1.18.1.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.18.1.zip",
-      "size": 1723175,
-      "sha256": "379cf42483e01d7bcd945109f4422e76aa738d5c36bc675adb0ce126b49febb3",
+      "version": "1.19",
+      "file": "XQ55_SpeedUp_Windows_1.19.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.19.zip",
+      "size": 1727589,
+      "sha256": "32157d4e8104107371a8ad51bf307d456d2192843380cd3d9deef26a8a6c7ea5",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
@@ -114,8 +114,8 @@
         ]
       },
       "changes": {
-        "ar": "لا يظهر شريط تمرير أفقي في الشريط الجانبي في النافذة القصيرة، ولا يعاد بناء الواجهة والنافذة مصغرة إلى شريط المهام، ويبقى مكان القراءة عند تغيير المقاس، ولا يتغير المقاس أثناء عمل جار.",
-        "en": "No sideways scrollbar in the side bar of a short window, no rebuild while the window is minimized to the taskbar, the reading place stays when the size changes, and the size does not change while a task runs."
+        "ar": "شكل ويندوز 11: استدارة أخف، وخطوط بمقاسات ويندوز، وألوان حالة موحدة، وخيار المظهر حسب ويندوز وهو الافتراضي لمن يشغل البرنامج أول مرة، والإعدادات في أسفل الشريط الجانبي.",
+        "en": "Windows 11 look: lighter corners, Windows type sizes, shared status colors, a Use Windows setting theme that is the default on first run, and Settings at the bottom of the side bar."
       },
       "admin": true,
       "internet": false
