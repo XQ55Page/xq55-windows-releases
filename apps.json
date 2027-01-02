@@ -59,11 +59,11 @@
     {
       "id": "speedup-windows",
       "name": "XQ55 SpeedUp Windows",
-      "version": "1.19",
-      "file": "XQ55_SpeedUp_Windows_1.19.zip",
-      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.19.zip",
-      "size": 1727589,
-      "sha256": "32157d4e8104107371a8ad51bf307d456d2192843380cd3d9deef26a8a6c7ea5",
+      "version": "1.19.1",
+      "file": "XQ55_SpeedUp_Windows_1.19.1.zip",
+      "url": "https://github.com/XQ55Page/xq55-windows-releases/raw/main/speedup-windows/XQ55_SpeedUp_Windows_1.19.1.zip",
+      "size": 1730813,
+      "sha256": "d831adb43b06d51fb37e88b8d6fb47d273d229c38e5684341429dfa390575df4",
       "run": "XQ55_SpeedUp_Windows.bat",
       "page": "https://xq55.com/xq55-speedup-windows/",
       "icon": {
@@ -114,8 +114,8 @@
         ]
       },
       "changes": {
-        "ar": "شكل ويندوز 11: استدارة أخف، وخطوط بمقاسات ويندوز، وألوان حالة موحدة، وخيار المظهر حسب ويندوز وهو الافتراضي لمن يشغل البرنامج أول مرة، والإعدادات في أسفل الشريط الجانبي.",
-        "en": "Windows 11 look: lighter corners, Windows type sizes, shared status colors, a Use Windows setting theme that is the default on first run, and Settings at the bottom of the side bar."
+        "ar": "قائمة المقاس بألوان المظهر، واختصاراتها صحيحة بالعربية. واسم نوع الملفات العربي لا ينقلب، وشرح الشريط الجانبي يختفي فورا، والبطاقات يعاد رسمها عند تغيير العرض، والعناوين لا تقص نقطتي الياء. والإعداد الذي يحميه ويندوز، مثل Widgets في ويندوز 11 الحديث، له رسالة واضحة. وإصلاحات للعرض من الاختبار على ويندوز 11 الحقيقي.",
+        "en": "The size menu follows the theme and its Arabic shortcuts show correctly. The Arabic file type name is no longer reversed, the side bar tooltip hides at once, cards redraw when the width changes, and headings keep the dots under the Arabic yaa. A setting that Windows protects, such as Widgets on recent Windows 11, gets a clear message. Layout fixes from testing on real Windows 11."
       },
       "admin": true,
       "internet": false
